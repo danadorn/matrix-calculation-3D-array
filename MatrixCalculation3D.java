@@ -17,7 +17,7 @@ public class MatrixCalculation3D {
     }
 
     static int[][][] readBothMatrices(Scanner scanner) {
-        int[][][] matrices = new int[2][2][2];  // 3D array!
+        int[][][] matrices = new int[2][2][2];
 
         String[] names = {"A", "B"};
         for (int m = 0; m < 2; m++) {
@@ -37,8 +37,8 @@ public class MatrixCalculation3D {
         // All data lives in one 3D array
         int[][][] matrices = readBothMatrices(scanner);
 
-        int[][] A = matrices[0];   // shortcut to Matrix A
-        int[][] B = matrices[1];   // shortcut to Matrix B
+        int[][] A = matrices[0];
+        int[][] B = matrices[1];
 
         System.out.println("\n--- Choose an operation ---");
         System.out.println("1. Addition       (A + B)");
